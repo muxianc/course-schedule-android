@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_window_background">#0F1013</color>
+    <color name="app_bar_divider">#2D2F37</color>
+    <!-- 桌面小组件 · 纸质文具深色：标签用暗金而不是亮黄，避免比正文还刺眼 -->
+    <color name="widget_text_primary">#E6E8EC</color>
+    <color name="widget_text_secondary">#A9B0BB</color>
+    <color name="widget_ink">#A9C0EA</color>
+    <color name="widget_row_background">#12FFFFFF</color>
+    <color name="widget_row_live_background">#3F3615</color>
+    <color name="widget_tag_background">#E6D28C</color>
+    <color name="widget_tag_text">#3A2D00</color>
+    <color name="widget_divider">#14FFFFFF</color>
+    <!-- 深色组件加一圈细描边，不会和深色壁纸混在一起 -->
+    <color name="widget_outline">#17FFFFFF</color>
+
+    <!-- 桌面小组件 · 活力撞色：亮蓝 / 亮黄 / 墨黑。课程行用不透明底色，硬阴影不会透出来；
+         edge / shade 是描边与硬阴影，用在 widget_vibrant_*.xml 和 widget_background_*_brutal.xml -->
+    <color name="widget_vibrant_text_primary">#F1F1F3</color>
+    <color name="widget_vibrant_text_secondary">#A3A6B0</color>
+    <!-- 小字用的亮蓝：#2F5BFF 在 8 种浅色背景上只有 4.2–4.4:1，小字加深一档到 >= 5.1:1 -->
+    <color name="widget_vibrant_ink_text">#7D9BFF</color>
+    <color name="widget_vibrant_ink">#7D9BFF</color>
+    <color name="widget_vibrant_row_background">#191A1F</color>
+    <color name="widget_vibrant_row_live_background">#382E14</color>
+    <color name="widget_vibrant_tag_background">#FFCF5C</color>
+    <color name="widget_vibrant_tag_text">#14151A</color>
+    <color name="widget_vibrant_divider">#14FFFFFF</color>
+    <color name="widget_vibrant_edge">#3B3E48</color>
+    <color name="widget_vibrant_shade">#000000</color>
+</resources>

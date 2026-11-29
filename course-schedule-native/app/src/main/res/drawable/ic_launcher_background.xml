@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动图标背景层：App 浅色主题的浅灰蓝底 #F3F4F8。源文件见 design/app-icon/ -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFF3F4F8"
+        android:pathData="M0,0H108V108H0Z" />
+</vector>

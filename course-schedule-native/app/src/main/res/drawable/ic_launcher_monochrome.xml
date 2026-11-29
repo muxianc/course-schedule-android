@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13 起的主题图标（单色层）：系统统一着色，课程名和标签挖空，书签和标签用透明度区分；星光只在彩色版里有，单色下会和卡片角连在一起 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="56"
+        android:rotation="-5">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M36.5,39H68.5A8.5,8.5 0 0 1 77,47.5V63.5A8.5,8.5 0 0 1 68.5,72H36.5A8.5,8.5 0 0 1 28,63.5V47.5A8.5,8.5 0 0 1 36.5,39ZM38.9,48H60.1A2.9,2.9 0 0 1 63,50.9V50.9A2.9,2.9 0 0 1 60.1,53.8H38.9A2.9,2.9 0 0 1 36,50.9V50.9A2.9,2.9 0 0 1 38.9,48ZM39.2,58.5H49.3A3.2,3.2 0 0 1 52.5,61.7V61.7A3.2,3.2 0 0 1 49.3,64.9H39.2A3.2,3.2 0 0 1 36,61.7V61.7A3.2,3.2 0 0 1 39.2,58.5ZM64,40H71.5V55L67.75,51.2L64,55Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.45"
+            android:pathData="M39.2,58.5H49.3A3.2,3.2 0 0 1 52.5,61.7V61.7A3.2,3.2 0 0 1 49.3,64.9H39.2A3.2,3.2 0 0 1 36,61.7V61.7A3.2,3.2 0 0 1 39.2,58.5Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.6"
+            android:pathData="M64,34H71.5V55L67.75,51.2L64,55Z" />
+    </group>
+</vector>

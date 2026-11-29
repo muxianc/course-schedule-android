@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">课程表</string>
+    <string name="widget_compact_name">紧凑课程</string>
+    <string name="widget_tiny_name">超小课程</string>
+    <string name="widget_double_name">今天与明天</string>
+    <string name="widget_list_name">课程列表</string>
+    <string name="widget_description">紧凑课程：显示今天剩余课程并支持明日预告</string>
+    <string name="widget_tiny_description">超小课程：显示正在上或下一节课，课上完后显示明天第一节</string>
+    <string name="widget_double_description">双日课程：并排显示今天和明天的课程</string>
+    <string name="widget_list_description">课程列表：纵向显示今天或明天的课程</string>
+</resources>
